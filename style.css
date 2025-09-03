@@ -1,0 +1,122 @@
+/* HND/CSS/2024/0369 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #333;
+  margin-bottom: 40px;
+}
+
+.producer-name {
+  font-size: 2.5rem;
+  color: #ffa500;
+  letter-spacing: 2px;
+}
+
+.main-nav a {
+  color: #e0e0e0;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+}
+
+.main-nav a:hover {
+  color: #ffa500;
+}
+
+.section {
+  padding: 40px 0;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+  border-left: 4px solid #ffa500;
+  padding-left: 15px;
+}
+
+.section-content {
+  font-size: 1.1rem;
+  max-width: 800px;
+}
+
+.track-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.track-card {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  padding: 25px;
+  border-radius: 8px;
+  flex-basis: calc(50% - 10px);
+  min-width: 300px;
+}
+
+.track-title {
+  font-size: 1.5rem;
+  color: #ffa500;
+  margin-bottom: 5px;
+}
+
+.track-artist {
+  font-size: 1rem;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.listen-button {
+  display: inline-block;
+  background-color: #ffa500;
+  color: #121212;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 5px;
+}
+
+.listen-button:hover {
+  background-color: #ff8c00;
+}
+
+.email-link {
+  color: #ffa500;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
+
+.main-footer {
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+  color: #888;
+}
+/* HND/CSS/2024/0369 */
